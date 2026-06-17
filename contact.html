@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RWD 必備 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CYUT Campus Event</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .hero-section {
+            height: 350px;
+        }
+
+        .event-img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .navbar .nav-link.active {
+            color: rgb(43, 168, 116) !important;
+        }
+
+        .fixed-box {
+            position: fixed;
+            top: 80px;
+            right: 20px;
+            width: 250px;
+            z-index: 999;
+        }
+        h5,h6{
+            text-align: center;
+        }
+    </style>
+
+</head>
+
+<br>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark  fixed-top">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                狗狗旅館 </a>
+
+            <!-- 手機版漢堡按鈕 -->
+             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span>&#10006;</span>
+            </button>
+
+            <!-- 收合區 -->
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">
+                            首頁
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="news.html">
+                            所有消息
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="adoption.html">
+                            領養理念
+                        </a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="dogs.html">
+                            待領養狗狗
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="info.html">
+                            領養資訊
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">
+                            聯絡我們
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="thing.html">
+                            我的想法
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+    <section
+        class="container-fluid bg-primary text-white text-center d-flex flex-column justify-content-center hero-section"
+        style="
+        height: 500px;
+        background-image: url('https://s3-us-west-1.amazonaws.com/niusnews-imgs/10217_11.jpg');
+        background-size: cover;
+        background-position: center 25%;
+        background-repeat: no-repeat;">
+        <section class="">
+
+            <h1> -- 聯絡我們 --</h1>
+
+        </section>
+
+
+        </div>
+
+    </section>
+    <section class="container py-5">
+
+        <h2 class="text-center mb-5">聯絡資訊</h2>
+
+        <h5>
+            <p> 地址：臺中市南屯區萬和路一段28之18號</p>
+            <p>電話：(04) 2386-9420  or  (04) 2386-9425</p>
+            <p>傳真：(04) 2386-9291</p>
+            <p>服務時間：週一～週五 08:00 - 17:00</p>
+        </h5>
+        <h6>如果你對領養有任何問題，歡迎聯絡我們</h6>
+
+        <div class="row">
+            <!-- 聯絡資訊 -->
+            <div class="col-md-6 mb-4">
+
+            </div>
+            <p>
+                <br>
+                <br>
+                
+                <!-- 表單 -->
+            <div class="">
+
+                <h2>申請表</h2>
+
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">姓名</label>
+                        <input type="text" class="form-control mb-3" placeholder="請填寫真實姓名" required>
+
+                        <label class="form-label">性別</label>
+                        <select class="form-select mb-3" required>
+                            <option value="">請選擇性別</option>
+                            <option value="男">男</option>
+                            <option value="女">女</option>
+                        </select>
+
+                        <label class="form-label">電話</label>
+                        <input type="password" class="form-control mb-3" placeholder="請輸入電話" required>
+
+
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="請輸入Email" required>
+
+                        <label class="form-label">選擇日期</label>
+                        <input type="date" class="form-control mb-3" placeholder="日期" required>
+
+                        <label class="form-label">狗狗名稱</label>
+                        <input type="text" class="form-control mb-3" placeholder="請輸入想領養的狗狗" required>
+                    </div>
+
+                    <button class="btn btn-success w-100">
+                        送出
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+        </p>
+        <!-- 底部標語 -->
+        <div class="text-center mt-5">
+            <h4 class="text-success">感謝您的愛心，使毛孩子也能擁有幸福</h4>
+        </div>
+
+    </section>
+    <footer class="bg-dark text-white text-center p-4">
+
+        11414060@gm.cyut.edu.tw
+        <br>
+        <br>
+        本網站參考臺中市動物保護防疫處資訊
+        <br>
+        有興趣歡迎點下面連結資訊
+        <br>
+        <a href="https://www.animal.taichung.gov.tw/1521448/1521481/1521486/1521490"target="_blank">台中市動物保護防疫處</a>
+    </footer>
+    <br><br><br>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

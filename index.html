@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    
+    <meta charset="UTF-8">
+
+    <!-- RWD 必備 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CYUT Campus Event</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .hero-section {
+            height: 350px;
+        }
+
+        .event-img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .navbar .nav-link.active {
+            color: rgb(43, 168, 116) !important;
+        }
+
+        .event-img {
+            height: 300px;
+            width: 70%;
+            object-fit: cover;
+            object-position: center 10%;
+            margin: 0 auto;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                狗狗旅館
+            </a>
+
+            <!-- 手機版漢堡按鈕 -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span>&#10006;</span>
+            </button>
+
+
+            <!-- 收合區 -->
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">
+                            首頁
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="news.html">
+                            所有消息
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="adoption.html">
+                            領養理念
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="dogs.html">
+                            待領養狗狗
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="info.html">
+                            領養資訊
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            聯絡我們
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="thing.html">
+                            我的想法
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section
+        class="container-fluid bg-primary text-white text-center d-flex flex-column justify-content-center hero-section"
+        style="
+        height: 500px;
+        background-image: url('https://s3-us-west-1.amazonaws.com/niusnews-imgs/10217_11.jpg');
+        background-size: cover;
+        background-position: center 25%;
+        background-repeat: no-repeat;">
+        <section class="">
+
+            <h1> -- 領養代替購買 --</h1>
+
+        </section>
+        <p class="lead">
+            帶我們回家吧~~
+        </p>
+
+        <div class="mt-3">
+
+            <button class="btn btn-success btn-lg">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="thing.html">
+                        設計理念
+                    </a>
+                </li>
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- 活動卡片區 -->
+    <section class="container my-5">
+
+        <h2 class="text-center mb-4">
+            最新待領養狗狗
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- 卡片 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+                    <span class="badge rounded-pill bg-danger position-absolute top-0 start-0 m-2">
+                        NEW
+                    </span>
+                    <img src="https://www.animal.taichung.gov.tw/media/1358611/11505110008-3.jpg"
+                        class="card-img-top event-img">
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            阿福
+                        </h5>
+
+                        <p class="text-muted">
+                            編號: 1150511008
+                        </p>
+
+                        <p class="card-text">
+                            幼犬<br>
+                            性別: 公<br>
+                            毛色: 咖啡色
+                        </p>
+
+                        <!-- 展開內容（重點） -->
+                        <div class="collapse" id="dog1">
+                            <hr>
+                            <p>
+                                驅蟲: 已驅腸道寄生蟲<br>
+                                預防針: 狂犬疫苗+幼犬五合一<br>
+                                絕育: 已絕育<br>
+                            </p>
+                        </div>
+
+                        <!-- 按鈕 -->
+                        <a href="1150511008.html" class="btn btn-primary">
+                            顯示更多
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+                    <span class="badge rounded-pill bg-danger position-absolute top-0 start-0 m-2">
+                        NEW
+                    </span>
+                    <img src="https://www.animal.taichung.gov.tw/media/1111327/11307016002%E8%AA%8D%E9%A4%8A-91.jpg"
+                        class="card-img-top event-img">
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            運來
+                        </h5>
+
+                        <p class="text-muted">
+                            編號: 11307016002
+                        </p>
+
+                        <p class="card-text">
+                            幼犬<br>
+                            性別: 母<br>
+                            毛色: 黑白色
+                        </p>
+                        <!-- 展開內容（重點） -->
+                        <div class="collapse" id="dog5">
+                            <hr>
+                            <p>
+                                驅蟲: 已驅腸道寄生蟲<br>
+                                預防針: 狂犬疫苗+幼犬五合一<br>
+                                絕育: 已絕育<br>
+                            </p>
+                        </div>
+
+                        <!-- 按鈕 -->
+                        <a href="11307016002.html" class="btn btn-primary">
+                            顯示更多
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+                    <span class="badge rounded-pill bg-danger position-absolute top-0 start-0 m-2">
+                        NEW
+                    </span>
+                    <img src="https://www.animal.taichung.gov.tw/media/1341961/11504256005%E8%AA%8D%E9%A4%8A-8.jpg"
+                        class="card-img-top event-img">
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            麻糬
+                        </h5>
+
+                        <p class="text-muted">
+                            編號: 11504256005
+                        </p>
+
+                        <p class="card-text">
+                            成犬<br>
+                            性別: 母<br>
+                            毛色: 黃棕色
+                        </p>
+
+                        <!-- 展開內容（重點） -->
+                        <div class="collapse" id="dog6">
+                            <hr>
+                            <p>
+                                驅蟲: 已驅腸道寄生蟲<br>
+                                預防針: 狂犬疫苗+成犬八合一<br>
+                                絕育: 已絕育<br>
+                            </p>
+                        </div>
+
+                        <!-- 按鈕 -->
+                        <a href="11504256005.html" class="btn btn-primary">
+                            顯示更多
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+                    <span class="badge rounded-pill bg-danger position-absolute top-0 start-0 m-2">
+                        NEW
+                    </span>
+                    <img src="https://www.animal.taichung.gov.tw/media/1342202/11504126002%E8%AA%8D%E9%A4%8A-92.jpg"
+                        class="card-img-top event-img">
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            小麥
+                        </h5>
+
+                        <p class="text-muted">
+                            編號: 11504126002
+                        </p>
+
+                        <p class="card-text">
+                            成犬<br>
+                            性別: 母<br>
+                            毛色: 黑白色
+                        </p>
+
+                        <!-- 展開內容（重點） -->
+                        <div class="collapse" id="dog8">
+                            <hr>
+                            <p>
+                                驅蟲: 已驅腸道寄生蟲<br>
+                                預防針: 狂犬疫苗+成犬八合一<br>
+                                絕育: 已絕育<br>
+                            </p>
+                        </div>
+
+                        <!-- 按鈕 -->
+                        <a href="11504126002.html" class="btn btn-primary">
+                            顯示更多
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+                    <span class="badge rounded-pill bg-danger position-absolute top-0 start-0 m-2">
+                        NEW
+                    </span>
+                    <img src="https://www.animal.taichung.gov.tw/media/1354782/11503200014%E9%96%8B-1.jpg"
+                        class="card-img-top event-img">
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            七喜
+                        </h5>
+
+                        <p class="text-muted">
+                            編號: 11503200014
+                        </p>
+
+                        <p class="card-text">
+                            成犬<br>
+                            性別: 公<br>
+                            毛色: 黑色
+                        </p>
+                        <!-- 展開內容（重點） -->
+                        <div class="collapse" id="dog9">
+                            <hr>
+                            <p>
+                                驅蟲: 已驅腸道寄生蟲<br>
+                                預防針: 狂犬疫苗+成犬八合一<br>
+                                絕育: 已絕育<br>
+                            </p>
+                        </div>
+
+                        <!-- 按鈕 -->
+                        <a href="11503200014.html" class="btn btn-primary">
+                            顯示更多
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+                    <span class="badge rounded-pill bg-danger position-absolute top-0 start-0 m-2">
+                        NEW
+                    </span>
+                    <img src="https://www.animal.taichung.gov.tw/media/1356061/11504220006%E6%8F%9B-1.jpg"
+                        class="card-img-top event-img">
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            元寶
+                        </h5>
+
+                        <p class="text-muted">
+                            編號: 11504220006
+                        </p>
+
+                        <p class="card-text">
+                            成犬<br>
+                            性別: 公<br>
+                            毛色: 黃色
+                        </p>
+
+                        <!-- 展開內容（重點） -->
+                        <div class="collapse" id="dog10">
+                            <hr>
+                            <p>
+                                驅蟲: 已驅腸道寄生蟲<br>
+                                預防針: 狂犬疫苗+成犬八合一<br>
+                                絕育: 已絕育<br>
+                            </p>
+                        </div>
+
+                        <!-- 按鈕 -->
+                        <a href="11504220006.html" class="btn btn-primary">
+                            顯示更多
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+    </section>
+
+    <!-- Sidebar 區 -->
+    <section class="container mb-5">
+
+        <div class="row">
+
+            <!-- 左側 -->
+            <div class="col-lg-8">
+
+                <div class="p-4 bg-light rounded shadow-sm">
+
+                    <h3 class="mb-3">
+                        最新消息
+                    </h3>
+
+                    <ul class="list-group">
+                        <li class="list-group-item">
+                            【2026/06/18】暑假志工招募中
+                            暑假志工招募中 招募暑假志工協助遛狗、清潔與活動支援，無需經驗，現場將提供簡單訓練與說明。
+
+                            <button class="btn btn-primary btn-sm" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#one">
+                                了解更多
+                            </button>
+                            <div class="collapse mt-3" id="one">
+                                <div class="card card-body">
+                                    志工工作內容包含遛狗、協助清潔環境、整理物資及陪伴毛孩互動等。
+                                    歡迎年滿16歲且喜愛動物的民眾踴躍參加。
+                                    <br><br>
+                                    報名時間：即日起至 2026/07/01
+                                    <br>
+                                    服務時間：每週一至週五 早上9點到下午4點
+                                    <button class="btn btn-primary btn-sm" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#one" id="btnOne">
+                                        收起訊息
+                                    </button>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="list-group-item">
+                            【2026/06/01】愛心物資募集活動
+
+                            <button class="btn btn-primary btn-sm" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#two">
+                                了解更多
+                            </button>
+                            <div class="collapse mt-3" id="two">
+                                <div class="card card-body">
+                                    為提供毛孩更完善的照顧環境，本中心長期募集各類生活物資，
+                                    希望透過大家的愛心捐助，讓等待領養的狗狗能夠獲得更好的照顧與陪伴。
+
+                                    <br><br>
+
+                                    目前急需物資：
+                                    <br>
+                                    • 犬用飼料<br>
+                                    • 罐頭及零食<br>
+                                    • 毛毯、睡墊<br>
+                                    • 清潔用品及消毒用品<br>
+                                    • 寵物玩具<br>
+
+                                    <br>
+
+                                    收件時間：每日上午 9:00 至 下午 5:00<br>
+                                    收件地點：愛心犬隻領養中心服務台
+
+                                    <br><br>
+
+                                    感謝每一位熱心捐助的民眾，您的愛心將幫助毛孩擁有更舒適、安全的生活環境，
+                                    也讓牠們在找到新家之前感受到更多溫暖與關懷。
+                                    <button class="btn btn-primary btn-sm" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#two" id="btnOne">
+                                        收起訊息
+                                    </button>
+                                </div>
+                            </div>
+
+                        </li>
+
+                        <li class="list-group-item">
+                            【2026/05/20】領養前須知更新
+
+                            <button class="btn btn-primary btn-sm" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#three">
+                                了解更多
+                            </button>
+                            <div class="collapse mt-3" id="three">
+                                <div class="card card-body">
+                                    為了讓毛孩能擁有穩定且幸福的生活環境，本中心已更新領養相關規定，
+                                    希望每位認養人在申請前都能充分了解照顧寵物所需的責任與義務。
+
+                                    <br><br>
+
+                                    領養前請確認：
+                                    <br>
+                                    • 已獲得家人同意飼養寵物。<br>
+                                    • 具備穩定的居住環境與經濟能力。<br>
+                                    • 願意提供毛孩適當的醫療照護與陪伴。<br>
+                                    • 不因搬家、工作或其他因素任意棄養。<br>
+
+                                    <br>
+
+                                    領養流程：
+                                    <br>
+                                    1. 填寫領養申請表。<br>
+                                    2. 與志工進行面談。<br>
+                                    3. 完成家訪或環境評估。<br>
+                                    4. 確認符合條件後辦理領養手續。<br>
+
+                                    <br>
+
+                                    感謝您的愛心與責任感，讓每隻毛孩都有機會找到溫暖的家。
+                                    <button class="btn btn-primary btn-sm" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#three" id="btnOne">
+                                        收起訊息
+                                    </button>
+                                </div>
+                            </div>
+
+                        </li>
+
+
+
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- 右側 -->
+            <div class="col-lg-4 mt-4 mt-lg-0">
+
+                <div class="p-4 bg-light rounded shadow-sm">
+
+                    <h3 class="mb-3">
+                        申請表
+                    </h3>
+                    <form>
+                        <div class="">
+
+                            <h2>申請表</h2>
+
+                            <form>
+                                <div class="mb-3">
+                                    <label class="form-label">姓名</label>
+                                    <input type="text" class="form-control mb-3" placeholder="請填寫真實姓名" required>
+
+                                    <label class="form-label">性別</label>
+                                    <select class="form-select mb-3" required>
+                                        <option value="">請選擇性別</option>
+                                        <option value="男">男</option>
+                                        <option value="女">女</option>
+                                    </select>
+
+                                    <label class="form-label">電話</label>
+                                    <input type="password" class="form-control mb-3" placeholder="請輸入電話" required>
+
+
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" placeholder="請輸入Email" required>
+
+                                    <label class="form-label">選擇日期</label>
+                                    <input type="date" class="form-control mb-3" placeholder="日期" required>
+
+                                    <label class="form-label">狗狗名稱</label>
+                                    <input type="text" class="form-control mb-3" placeholder="請輸入想領養的狗狗" required>
+                                </div>
+
+                                <button class="btn btn-success w-100">
+                                    送出
+                                </button>
+                            </form>
+
+                        </div>
+
+                </div>
+            </div>
+        </div>
+        </div>
+
+        </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-4">
+
+        11414060@gm.cyut.edu.tw
+        <br>
+        <br>
+        本網站參考臺中市動物保護防疫處資訊
+        <br>
+        有興趣歡迎點下面連結資訊
+        <br>
+        <a href="https://www.animal.taichung.gov.tw/1521448/1521481/1521486/1521490" target="_blank">台中市動物保護防疫處</a>
+    </footer>
+    <br><br><br>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+
+
+</body>
+
+
+</html>
